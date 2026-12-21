@@ -12,14 +12,16 @@
 -->
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=190&section=header&text=wangcyuyan&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Code%20%C2%B7%20Build%20%C2%B7%20Learn&descSize=16&descAlignY=56" width="100%" alt="wangcyuyan banner" />
+  <img class="avatar" src="https://github.com/wangcyuyan.png?size=240" width="112" height="112" alt="Sweety W 的头像" />
+  <br/><br/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=190&section=header&text=Sweety%20W&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Code%20%C2%B7%20Build%20%C2%B7%20Learn&descSize=16&descAlignY=56" width="100%" alt="Sweety W banner" />
   <br/><br/>
   <a href="https://github.com/wangcyuyan">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=3B82F6&center=true&vCenter=true&width=620&height=45&lines=Hi%2C+I%27m+wangcyuyan+%F0%9F%91%8B;Build+things+that+actually+work.;Python+%C3%97+TypeScript+%C3%97+Electron;Keep+learning%2C+keep+shipping." alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=3B82F6&center=true&vCenter=true&width=620&height=45&lines=Hi%2C+I%27m+Sweety+W+%F0%9F%91%8B;Build+things+that+actually+work.;Python+%C3%97+TypeScript+%C3%97+Electron;Keep+learning%2C+keep+shipping." alt="Typing SVG" />
   </a>
   <p>
-    一个喜欢把想法做成「能跑起来的东西」的开发者。<br/>
-    主力 <b>Python</b> / <b>TypeScript</b>，最近沉迷 <b>Electron</b> 与 AI 桌面应用。
+    你好，我是 <b>Sweety W</b> —— 一个喜欢把想法做成「能跑起来的东西」的开发者。<br/>
+    主力 <b>Python</b> / <b>TypeScript</b>，最近沉迷 <b>Electron</b>、<b>AI Agent</b> 与实用小工具。
   </p>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,ts,js,electron,html,css,java,androidstudio,git,github,vscode,windows,pytorch,ubuntu,linux,bash,powershell,firefox&perline=18&theme=dark" />
@@ -39,52 +41,55 @@
 
 ## 🚀 精选项目
 
+### 📥 douyin-favorites-harvest
+
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <h3>🤖 <a href="https://github.com/wangcyuyan/xiaoxiaoyan-desktop-pet">xiaoxiaoyan-desktop-pet</a></h3>
-      <p><b>小小闫桌宠</b> —— 一只会记住你、和你慢慢变熟的 Electron AI 桌面宠物。</p>
+    <td width="100%" valign="top">
+      <p><b>抖音收藏 / 博主内容提取与分级总结</b> —— 把收藏或指定博主的图文、视频，变成一份带 🌟🌟🌟 / 🌟🌟 / 🌟 分级与行动建议的《分析总结.md》。</p>
       <ul>
-        <li><b>三轴好感度</b> + 六级关系阶梯，情绪真实影响行为</li>
-        <li><b>三层记忆</b> + 潮汐衰减 + 归档检索，聊过的不会被遗忘</li>
-        <li><b>零成本模型接入</b>：自动发现本机 DSH 桥接端点</li>
+        <li><b>Firefox 自主扫码登录</b>：独立会话，用抖音 App 亲自扫码；<b>不读取、不复用</b>系统浏览器 Cookie 或旧登录态</li>
+        <li><b>图文 / 视频通吃</b>：图文逐字提取 + 配图 + 可选 OCR；视频经 <b>faster-whisper</b> 内置语音转写，自动识别并跳过占位音频</li>
+        <li><b>抗风控与断点续跑</b>：接口顺序采集、暖场节流、失败冷却重试、已处理条目自动跳过</li>
+        <li><b>验证闭环</b>：覆盖率、正文质量、占位词、编码、分级与分析建议逐项过闸，不过关不交付</li>
+        <li><b>可复用的 Agent Skill</b>：SKILL.md + 确定性脚本 + 20 条真实踩坑记录，支持 Codex / Claude Code / WorkBuddy 等能读 SKILL.md 的代理</li>
       </ul>
-      <p><code>TypeScript</code> <code>Electron</code> <code>MIT</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>📥 <a href="https://github.com/wangcyuyan/douyin-favorites-harvest">douyin-favorites-harvest</a></h3>
-      <p><b>抖音收藏提取</b> —— 把收藏或指定博主的内容，变成一份分级分析总结。</p>
-      <ul>
-        <li><b>图文 / 视频通吃</b>：图文抓正文配图，视频走语音识别 ASR</li>
-        <li><b>免扫码登录</b>：复用 Firefox Cookie，支持断点续跑</li>
-        <li><b>稳定交付</b>：风控退避 + 验证闭环，经 8/8 篇实战验证</li>
-      </ul>
-      <p><code>Python</code> <code>自动化</code></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>📅 <a href="https://github.com/wangcyuyan/daily-apk">daily-apk</a></h3>
-      <p><b>每日卡片</b> —— 壳与内容分离：APK 只是浏览器壳，内容每天在云端更新。</p>
-      <ul>
-        <li><b>每日心理哲学 + 毛选精选</b>，每一条都配大白话解读</li>
-        <li><b>装一次，永远最新</b>：GitHub Pages 托管，启动即拉取</li>
-        <li><b>离线兜底</b>：无网络 / 无密钥时回退内置真实语料库</li>
-      </ul>
-      <p><code>Python</code> <code>Android</code> <code>GitHub Pages</code> · <a href="https://wangcyuyan.github.io/daily-apk/">在线预览</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🐟 <a href="https://github.com/wangcyuyan/ToastFish-KaoYan1000">ToastFish-KaoYan1000</a></h3>
-      <p><b>考研背单词</b> —— 基于 ToastFish 深度定制的考研英语背单词工具。</p>
-      <ul>
-        <li><b>考研高频 1000 词</b>，英 / 美音标齐全</li>
-        <li><b>FSRS 遗忘曲线</b> + 每日 30 词限额，到期复习优先</li>
-        <li><b>弹词「骚扰」模式</b>：白天每小时随机弹词，专治拖延</li>
-      </ul>
-      <p><code>Windows</code> <code>.NET</code> <code>FSRS</code></p>
+      <p>
+        <a href="https://github.com/wangcyuyan/douyin-favorites-harvest"><b>👉 查看项目</b></a> ｜
+        <a href="https://github.com/wangcyuyan/douyin-favorites-harvest/blob/main/SKILL.md">SKILL.md</a> ｜
+        <a href="https://github.com/wangcyuyan/douyin-favorites-harvest/releases">Release</a>
+      </p>
+      <p><code>Python</code> <code>Playwright Firefox</code> <code>faster-whisper</code> <code>Agent Skill</code> <code>MIT</code></p>
     </td>
   </tr>
 </table>
+
+### 📅 daily-apk
+
+<table>
+  <tr>
+    <td width="100%" valign="top">
+      <p><b>每日一思</b> —— 每天两页：一页心理学，一页毛选。自动生成、离线可用的每日阅读 PWA / Android WebView 壳。</p>
+      <ul>
+        <li><b>每日自动更新</b>：GitHub Actions 定时生成内容并发布到 GitHub Pages，打开即看当天最新</li>
+        <li><b>双端体验</b>：浏览器直接访问，或安装 Android APK；壳与内容分离，装一次持续更新</li>
+        <li><b>离线可用</b>：Service Worker 缓存 + 离线兜底语料，断网也有内容可读</li>
+        <li><b>可回溯</b>：每日数据带归档与 JSON 校验，支持切换日期回看</li>
+      </ul>
+      <p>
+        <a href="https://wangcyuyan.github.io/daily-apk/"><b>🌐 在线体验</b></a> ｜
+        <a href="https://github.com/wangcyuyan/daily-apk/releases/latest"><b>⬇️ 下载 APK</b></a> ｜
+        <a href="https://github.com/wangcyuyan/daily-apk"><b>查看源码</b></a>
+      </p>
+      <p><code>Python</code> <code>JavaScript PWA</code> <code>Android WebView</code> <code>GitHub Pages</code> <code>MIT</code></p>
+    </td>
+  </tr>
+</table>
+
+### 📦 更多项目
+
+- 🐟 [ToastFish-KaoYan1000](https://github.com/wangcyuyan/ToastFish-KaoYan1000) —— 考研英语背单词小工具
+- 🐾 [xiaoxiaoyan-desktop-pet](https://github.com/wangcyuyan/xiaoxiaoyan-desktop-pet) —— Electron AI 桌面宠物
 
 ## 🧠 我的工作法 · 来自长期知识库
 
