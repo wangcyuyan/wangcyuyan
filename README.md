@@ -1,5 +1,5 @@
 <!--
-  wangcyuyan 的 GitHub 主页 README
+  Sweety W 的 GitHub 主页 README
   参考 / 使用的开源项目：
   - rahuldkjain/github-profile-readme-generator  主页 README 结构参考
   - kyechan99/capsule-render                     顶部 / 底部动态横幅
@@ -30,7 +30,6 @@
 
 ## 🙋 关于我
 
-- 🔭 目前在折腾 **小小闫桌宠** —— 一只会记住你的 Electron AI 桌面宠物
 - 🧰 技能点亮：**Python · TypeScript · Electron · PyTorch · Linux 自动化**
 - 🧪 喜欢把重复的事交给脚本：采集、整理、总结、提醒
 - 🧠 用长期知识库 + 三阶段阶梯法，让每个项目都比上一个更省力
