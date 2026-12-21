@@ -100,8 +100,17 @@
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=wangcyuyan&theme=tokyonight" width="100%" alt="Profile Summary" />
 </div>
 
-<!-- SNAKE:START -->
-<!-- SNAKE:END -->
+## 🐍 贡献贪吃蛇
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wangcyuyan/wangcyuyan/output/snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/wangcyuyan/wangcyuyan/output/snake.svg" />
+    <img alt="GitHub 贡献贪吃蛇" src="https://raw.githubusercontent.com/wangcyuyan/wangcyuyan/output/snake.svg" />
+  </picture>
+  <br/>
+  <sub>贪吃蛇由 GitHub Actions 每 12 小时自动更新 · Powered by <a href="https://github.com/Platane/snk">Platane/snk</a></sub>
+</div>
 
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer&text=Thanks%20for%20visiting!&fontSize=22&fontColor=ffffff&animation=fadeIn&fontAlignY=70" width="100%" alt="footer" />
