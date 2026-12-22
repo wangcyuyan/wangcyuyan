@@ -86,6 +86,26 @@
   </tr>
 </table>
 
+### 🧭 git-visualizer
+
+<table>
+  <tr>
+    <td width="100%" valign="top">
+      <p><b>AI 时代 Git 可视化学习站点</b> —— 把“看不见摸不着”的 Git 过程做成可看、可点、可回放的页面：11 幕剧本、四格子流水线、分支图、回滚实验室、worktree 与 Issue/PR 协作闭环，并支持本机真实 Git 仓库只读查看。</p>
+      <ul>
+        <li><b>11 幕 37 步剧本</b>：从 <code>git init</code> 到 Issue/PR 合并关闭，覆盖视频全部知识点</li>
+        <li><b>可视化回放</b>：工作区 → 暂存区 → 提交历史 → 远端仓库四格子状态流转</li>
+        <li><b>真实仓库只读</b>：本地服务读取本机 Git 仓库，不修改原仓库</li>
+        <li><b>在线 + 本地双形态</b>：GitHub Pages 在线体验；本地双击 <code>start.bat</code> 读取自己的仓库</li>
+      </ul>
+      <p>
+        <a href="https://wangcyuyan.github.io/git-visualizer/"><b>🌐 在线体验</b></a> ｜
+        <a href="https://github.com/wangcyuyan/git-visualizer"><b>查看源码</b></a>
+      </p>
+      <p><code>React</code> <code>TypeScript</code> <code>Vite</code> <code>React Flow</code> <code>Git</code> <code>MIT</code></p>
+    </td>
+  </tr>
+</table>
 ### 📦 更多项目
 
 - 🐟 [ToastFish-KaoYan1000](https://github.com/wangcyuyan/ToastFish-KaoYan1000) —— 考研英语背单词小工具
